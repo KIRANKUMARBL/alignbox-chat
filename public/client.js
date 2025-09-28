@@ -7,7 +7,7 @@ const anonToggle = document.getElementById('anonToggle');
 const appearAs = document.getElementById('appearAs');
 
 let anonymous = true;
-let myName = 'Kiran';
+let myName = 'Mythri';
 appearAs.textContent = anonymous ? 'Anonymous' : myName;
 
 anonToggle.addEventListener('click', () => {
